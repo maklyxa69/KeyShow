@@ -18,9 +18,9 @@
 
 ![PySide6](https://img.shields.io/badge/PySide6-Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/KeyShow?style=for-the-badge&color=ffcc00)
+![Stars](https://img.shields.io/github/stars/maklyxa69/KeyShow?style=for-the-badge&color=ffcc00)
 
-![Downloads](https://img.shields.io/github/downloads/YOUR_USERNAME/KeyShow/total?style=for-the-badge&color=8b5cf6)
+![Downloads](https://img.shields.io/github/downloads/maklyxa69/KeyShow/total?style=for-the-badge&color=8b5cf6)
 
 <br>
 
